@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "EV Market Update: India’s New Policy Push",
+    "category": "Policy",
+    "date": "2026-05-01",
+    "summary": "Government incentives and new charging targets are shaping India’s electric vehicle landscape for 2026.",
+    "body": "The latest EV policy update focuses on expanding charging infrastructure and reducing upfront costs for new buyers.\n\nOfficials plan to add fast chargers in 150 cities and provide tax relief for local manufacturers.\n\nBuyers should watch for updated subsidy programs and state-level perks that may impact the next wave of EV launches.",
+    "image": "/posts/images/post-1.svg"
+  },
+  {
+    "id": 2,
+    "title": "Top 5 Affordable Electric Cars for Daily Commute",
+    "category": "Reviews",
+    "date": "2026-05-03",
+    "summary": "Find the most budget-friendly EVs offering the best balance of range, features, and value this year.",
+    "body": "Compact hatchbacks and small sedans now dominate the affordable EV segment with strong city range and smart tech.\n\nComparing price, charging speed, and ownership cost helps buyers choose the right model for everyday use.\n\nThese top five picks deliver reliable driving range without the premium price tag.",
+    "image": "/posts/images/post-2.svg"
+  },
+  {
+    "id": 3,
+    "title": "Charging Guide: Fast, Home, and Destination Charging",
+    "category": "Charging",
+    "date": "2026-05-05",
+    "summary": "Learn when to use fast charging, home chargers, and destination charging for the smoothest EV ownership.",
+    "body": "Home charging remains the most convenient daily option for EV owners, especially with a dedicated wall box.\n\nFast chargers are ideal for long trips or when time is tight, but frequent use can increase battery heat.\n\nDestination charging is a helpful supplement, letting drivers top up at hotels, malls, and workplaces while they take care of other tasks.",
+    "image": "/posts/images/post-3.svg"
+  },
+  {
+    "id": 4,
+    "title": "Battery Health Tips for Long EV Life",
+    "category": "Maintenance",
+    "date": "2026-05-06",
+    "summary": "Simple habits such as moderate charging and temperature care can help preserve EV battery health.",
+    "body": "Maintaining a battery state of charge between 20% and 80% reduces stress and extends overall lifespan.\n\nAvoid exposing the vehicle to extreme heat for long periods, and park in shaded or covered areas whenever possible.\n\nRegular software updates from the manufacturer also keep battery management systems working efficiently.",
+    "image": "/posts/images/post-4.svg"
+  },
+  {
+    "id": 5,
+    "title": "Tesla vs Tata: Compact EV Battle",
+    "category": "Technology",
+    "date": "2026-05-07",
+    "summary": "Two compact EVs face off on range, price, and daily usability for city driving.",
+    "body": "The latest comparison highlights differences in battery range, charging support, and cabin comfort.\n\nOne model offers advanced driver assistance and a sleek digital experience, while the other delivers strong value with practical features.\n\nUltimately, the choice depends on whether buyers prioritize tech-led performance or affordable long-term ownership.",
+    "image": "/posts/images/post-5.svg"
+  },
+  {
+    "id": 6,
+    "title": "New EV Models Launching This Summer",
+    "category": "Launch",
+    "date": "2026-05-08",
+    "summary": "A fresh wave of electric sedans, SUVs, and compact models is headed to showrooms worldwide.",
+    "body": "Manufacturers are introducing new EVs across multiple price segments, with several aimed at first-time buyers.\n\nImproved aerodynamics and longer range are common themes for this year’s launches.\n\nWatch for showroom availability, introductory pricing, and pre-booking offers from local dealers.",
+    "image": "/posts/images/post-6.svg"
+  },
+  {
+    "id": 7,
+    "title": "Electric SUV Review: Range, Price, and Features",
+    "category": "Reviews",
+    "date": "2026-05-09",
+    "summary": "A practical electric SUV can offer roomy space, strong performance, and sensible ownership costs.",
+    "body": "This review explores cabin comfort, battery range, charging compatibility, and key safety features.\n\nSUV buyers now have compelling EV choices that balance family utility with low running costs.\n\nThe most convincing candidates combine efficient motors with intelligent cabin design and a competitive warranty.",
+    "image": "/posts/images/post-7.svg"
+  },
+  {
+    "id": 8,
+    "title": "Government Incentives for EV Buyers Explained",
+    "category": "Incentives",
+    "date": "2026-05-10",
+    "summary": "From tax credits to registration savings, find out which EV incentives can lower your cost of ownership.",
+    "body": "Several state and national programs now offer rebates, lower registration fees, and charging subsidies.\n\nUnderstanding eligibility criteria helps buyers maximize the available financial support.\n\nMany incentives also prioritize local manufacturing and more affordable models for mass adoption.",
+    "image": "/posts/images/post-8.svg"
+  },
+  {
+    "id": 9,
+    "title": "EV Maintenance: Save Money with Simple Checks",
+    "category": "Maintenance",
+    "date": "2026-05-12",
+    "summary": "Routine EV care keeps your vehicle reliable and lowers long-term service costs.",
+    "body": "Check tire pressure regularly, keep brake fluid refreshed, and monitor cabin filters for better efficiency.\n\nSoftware updates are often the simplest way to improve the vehicle’s range and safety.\n\nEarly troubleshooting can prevent small issues from becoming more expensive repairs.",
+    "image": "/posts/images/post-9.svg"
+  },
+  {
+    "id": 10,
+    "title": "How EVs Impact Urban Air Quality",
+    "category": "Environment",
+    "date": "2026-05-14",
+    "summary": "Electric vehicles are helping cities reduce tailpipe pollution and improve public health.",
+    "body": "EV adoption can significantly lower local NOx and particulate emissions from transportation.\n\nCleaner air also supports better respiratory health for city residents.\n\nThe transition to electric mobility pairs well with cleaner public transit and cycling infrastructure.",
+    "image": "/posts/images/post-10.svg"
+  }
+]
